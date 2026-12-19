@@ -1,0 +1,11 @@
+node_modules
+dist
+data
+.git
+.wrangler
+*.db
+*.db-wal
+*.db-shm
+tests
+vitest.config.ts
+wrangler.toml
