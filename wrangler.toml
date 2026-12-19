@@ -5,5 +5,5 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "personal-ledger"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "8f6bc4bb-1f16-486d-bb09-2e365fea797d"
 migrations_dir = "migrations"
